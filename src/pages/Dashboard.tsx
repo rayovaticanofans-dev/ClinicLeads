@@ -251,7 +251,7 @@ export default function Dashboard() {
                       </td>
                       <td style={{ padding: '0.875rem 1rem' }}>
                         <a
-                          href={`https://wa.me/54${lead.whatsapp}?text=${encodeURIComponent(`Hola ${lead.nombre.split(' ')[0]}! Soy de ClinicLeads. Vi que te interesa ${lead.tratamiento}. ¿Podemos coordinar una consulta?`)}`}
+                          href={`https://wa.me/54${lead.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent('Hola! Soy de ClinicLeads. Vi que te interesa ' + lead.tratamiento + '. ¿Podemos coordinar una consulta?')}`}
                           target="_blank"
                           rel="noopener noreferrer"
                           style={{
