@@ -1,18 +1,7 @@
 import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import Navbar from '../components/Navbar'
-
-interface Lead {
-  id: string
-  nombre: string
-  edad: number
-  tratamiento: string
-  whatsapp: string
-  cuando: string
-  fecha: string
-  estado: string
-  clinica: string
-}
+import type { Lead } from '../types/Lead'
 
 const TRATAMIENTOS = [
   'Botox',

@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, PieChart, Pie, Cell, Legend } from 'recharts'
 import Navbar from '../components/Navbar'
-import type { Lead } from './Dashboard'
+import type { Lead } from '../types/Lead'
 
 const DEMO_LEADS: Lead[] = [
   { id: '1', nombre: 'María García', edad: 35, tratamiento: 'Botox', whatsapp: '1155551234', fecha: '2024-01-15', estado: 'Cerrado', clinica: 'default' },

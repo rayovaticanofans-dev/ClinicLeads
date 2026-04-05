@@ -2,17 +2,7 @@ import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts'
 import Navbar from '../components/Navbar'
-
-export interface Lead {
-  id: string
-  nombre: string
-  edad: number
-  tratamiento: string
-  whatsapp: string
-  fecha: string
-  estado: 'Nuevo' | 'Contactado' | 'Cita agendada' | 'Cerrado'
-  clinica: string
-}
+import type { Lead } from '../types/Lead'
 
 const DEMO_LEADS: Lead[] = [
   { id: '1', nombre: 'María García', edad: 35, tratamiento: 'Botox', whatsapp: '1155551234', fecha: '2024-01-15', estado: 'Cerrado', clinica: 'default' },
