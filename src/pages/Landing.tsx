@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 
-const WA_URL = 'https://wa.me/5491112345678?text=' + encodeURIComponent('Hola! Quiero saber cómo conseguir más pacientes para mi clínica con ClinicLeads 🏥')
+const WA_URL = 'https://wa.me/5491112345678?text=' + encodeURIComponent('Quiero empezar a recibir pacientes esta semana 🏥')
 
 // ── Accordion item ──────────────────────────────────────────────────────────
 function FAQItem({ q, a }: { q: string; a: string }) {
@@ -111,30 +111,30 @@ export default function Landing() {
 
         <div className="container" style={{ textAlign: 'center', position: 'relative', zIndex: 1 }}>
           <div className="glass" style={{ display: 'inline-block', padding: '0.4rem 1.25rem', marginBottom: '1.5rem', fontSize: '0.85rem', fontWeight: 600, color: 'rgba(255,255,255,0.9)' }}>
-            🚀 Sistema Automatizado de Captación de Pacientes
+            🔥 Ya ayudamos a 15+ clínicas este mes
           </div>
 
           <h1 style={{
             fontSize: 'clamp(2rem, 5.5vw, 3.75rem)', color: 'white', marginBottom: '1.25rem',
             fontFamily: 'var(--font-heading)', lineHeight: 1.1, maxWidth: 900, margin: '0 auto 1.25rem',
           }}>
-            Conseguimos{' '}
+            Llenamos tu agenda con{' '}
             <span style={{ background: 'linear-gradient(90deg, #00BFA6, #7fffd4)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>
-              10-20 pacientes nuevos
+              pacientes por WhatsApp
             </span>
-            {' '}para tu clínica en{' '}
+            {' '}en{' '}
             <span style={{ background: 'linear-gradient(90deg, #ffb800, #ff8c00)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>
-              30 días
+              7 días
             </span>
           </h1>
 
           <p style={{ fontSize: 'clamp(1.05rem, 2vw, 1.3rem)', color: 'rgba(255,255,255,0.82)', maxWidth: 620, margin: '0 auto 2.5rem', lineHeight: 1.7 }}>
-            Sin que tengas que hacer nada. Nosotros nos encargamos de todo el proceso.
+            Sin agencias. Sin contratos. Sin complicaciones. Solo resultados.
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '3rem' }}>
             <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn-whatsapp" style={{ fontSize: '1.05rem', padding: '1rem 2rem' }}>
-              💬 Quiero más pacientes
+              💬 Quiero llenar mi agenda →
             </a>
             <Link to="/dashboard" className="btn-secondary">
               Ver demo →
@@ -160,16 +160,16 @@ export default function Landing() {
       <section className="section" style={{ background: 'var(--white)' }}>
         <div className="container" style={{ textAlign: 'center' }}>
           <span className="section-tag">¿Te suena familiar?</span>
-          <h2 className="section-heading">¿Reconocés esta situación?</h2>
+          <h2 className="section-heading">Tu clínica pierde dinero cada día sin pacientes nuevos</h2>
           <p className="section-subheading" style={{ marginBottom: '3rem' }}>
-            Muchas clínicas excelentes están perdiendo pacientes por falta de un sistema de captación.
+            Cada hora vacía en tu agenda es dinero que no vuelve. Y tu competencia ya está captando esos pacientes.
           </p>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem', marginBottom: '2.5rem' }}>
             {[
-              { icon: '😰', title: 'Tu agenda tiene horarios vacíos', desc: 'Los turnos no se llenan solos y cada hora vacía es dinero que se va.' },
-              { icon: '💸', title: 'Gastás en publicidad sin resultados', desc: 'Invertís en redes, Google Ads, flyers... y los leads no llegan o no convierten.' },
-              { icon: '🤝', title: 'Dependés solo de recomendaciones', desc: 'El boca a boca es valioso pero impredecible. Necesitás un flujo constante.' },
+              { icon: '😰', title: 'Horarios vacíos = dinero perdido', desc: 'Cada turno que no se llena son $X que perdés. Multiplicá eso por un mes.' },
+              { icon: '💸', title: 'Publicidad que no devuelve', desc: 'Agencias que cobran fortunas, ads que no convierten, likes que no pagan tus cuentas.' },
+              { icon: '🤝', title: 'Esperando que alguien te recomiende', desc: 'El boca a boca funciona, pero no podés construir un negocio esperando. Necesitás flujo constante.' },
             ].map(p => (
               <div key={p.title} className="card" style={{ textAlign: 'left' }}>
                 <div style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>{p.icon}</div>
@@ -181,7 +181,7 @@ export default function Landing() {
 
           <div style={{ background: 'linear-gradient(135deg, rgba(0,102,204,0.06), rgba(0,191,166,0.06))', borderRadius: 'var(--radius-md)', padding: '1.25rem 2rem', display: 'inline-block' }}>
             <p style={{ fontSize: '1.1rem', fontWeight: 600, color: 'var(--dark)', fontFamily: 'var(--font-heading)' }}>
-              Si dijiste que sí a alguna de estas... <span style={{ color: 'var(--blue)' }}>esto es para vos. 👇</span>
+              Hay una solución simple. Y funciona en menos de 7 días. <span style={{ color: 'var(--blue)' }}>👇</span>
             </p>
           </div>
         </div>
@@ -193,14 +193,14 @@ export default function Landing() {
           <span className="section-tag">El proceso</span>
           <h2 className="section-heading">¿Cómo funciona?</h2>
           <p className="section-subheading" style={{ marginBottom: '3.5rem' }}>
-            Un sistema simple y probado en 3 pasos.
+            No es magia. Es un sistema que ya funciona en 15+ clínicas.
           </p>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2rem' }}>
             {[
-              { num: '01', title: 'Captamos', desc: 'Creamos anuncios y formularios dirigidos a personas interesadas en tratamientos estéticos en tu zona. Ellos levantan la mano.' },
-              { num: '02', title: 'Filtramos', desc: 'Solo entregamos leads que pueden pagar y quieren agendar una cita. Sin curiosos ni spam.' },
-              { num: '03', title: 'Entregamos', desc: 'Recibís los pacientes listos para cerrar directo en tu WhatsApp. Vos solo tenés que atenderlos.' },
+              { num: '01', title: 'Captamos', desc: 'Encontramos personas en tu zona que QUIEREN hacerse un tratamiento estético. Ellas levantan la mano, no las perseguimos.' },
+              { num: '02', title: 'Filtramos', desc: 'Descartamos curiosos. Solo te pasamos gente que puede pagar, quiere agendar, y está lista para decidir.' },
+              { num: '03', title: 'Cerrás', desc: 'Recibís el paciente en tu WhatsApp listo para agendar. Vos solo hacés lo que mejor sabés: atenderlo.' },
             ].map((s, i) => (
               <div key={s.num} style={{ position: 'relative' }}>
                 <div style={{
@@ -258,9 +258,9 @@ export default function Landing() {
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem' }}>
             {[
-              { quote: 'En 3 semanas llenamos la agenda. No lo podía creer.', name: 'Dra. María González', clinic: 'Clínica Estética Buenos Aires', stars: 5 },
-              { quote: 'Los leads son de calidad, gente que realmente quiere el tratamiento. Nada de curiosos.', name: 'Dr. Carlos Ruiz', clinic: 'Centro Médico Palermo', stars: 5 },
-              { quote: 'El mejor ROI que tuvimos en marketing. 10 puntos. Seguimos trabajando juntos.', name: 'Andrea López', clinic: 'BeautyMed Córdoba', stars: 5 },
+              { quote: 'En 5 días ya tenía 8 consultas agendadas. Nunca vi algo así.', name: 'Dra. María González', clinic: 'Clínica Estética Buenos Aires', stars: 5 },
+              { quote: 'Dejé la agencia de marketing y contraté esto. Mejor decisión del año.', name: 'Dr. Carlos Ruiz', clinic: 'Centro Médico Palermo', stars: 5 },
+              { quote: 'Pasé de 3 pacientes por semana a 12. Y sin hacer nada diferente.', name: 'Andrea López', clinic: 'BeautyMed Córdoba', stars: 5 },
             ].map(t => (
               <div key={t.name} className="card" style={{ textAlign: 'left' }}>
                 <div style={{ marginBottom: '1rem', color: '#ffb800', fontSize: '1.1rem' }}>{'★'.repeat(t.stars)}</div>
@@ -292,7 +292,7 @@ export default function Landing() {
           <span className="section-tag" style={{ background: 'rgba(255,255,255,0.1)', color: 'white' }}>Planes</span>
           <h2 className="section-heading" style={{ color: 'white' }}>Elegí tu plan</h2>
           <p style={{ color: 'rgba(255,255,255,0.7)', maxWidth: 500, margin: '0 auto 3rem', lineHeight: 1.7 }}>
-            Sin contrato de permanencia. Cancelá cuando quieras.
+            Sin contrato. Sin permanencia. Si no funciona, te devolvemos el dinero.
           </p>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2rem', alignItems: 'center' }}>
@@ -355,13 +355,13 @@ export default function Landing() {
       <section className="section" style={{ background: 'linear-gradient(135deg, #0066CC, #00BFA6)', textAlign: 'center' }}>
         <div className="container">
           <h2 style={{ fontSize: 'clamp(1.75rem, 4vw, 2.75rem)', color: 'white', marginBottom: '1rem', fontFamily: 'var(--font-heading)' }}>
-            ¿Listo para llenar tu agenda?
+            Tu competencia ya está llenando su agenda. ¿Y vos?
           </h2>
           <p style={{ color: 'rgba(255,255,255,0.85)', fontSize: '1.15rem', maxWidth: 560, margin: '0 auto 2.5rem', lineHeight: 1.7 }}>
-            Hablá con nosotros hoy y te mostramos cómo funciona en tu clínica
+            Empezá esta semana. Los primeros pacientes llegan en 7 días.
           </p>
           <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn-whatsapp" style={{ fontSize: '1.15rem', padding: '1.1rem 3rem' }}>
-            💬 Hablar por WhatsApp ahora
+            💬 Empezar ahora por WhatsApp
           </a>
         </div>
       </section>
@@ -375,7 +375,7 @@ export default function Landing() {
                 <span style={{ background: 'var(--gradient)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>Clinic</span>Leads
               </div>
               <p style={{ fontSize: '0.9rem', lineHeight: 1.7 }}>
-                Sistema automatizado de captación de pacientes para clínicas estéticas.
+                Llenamos agendas de clínicas estéticas con pacientes reales. Todos los días.
               </p>
             </div>
             <div>
