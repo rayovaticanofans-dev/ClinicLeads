@@ -218,7 +218,7 @@ export default function Reporte() {
             Renovemos para el próximo mes y seguimos llenando tu agenda con pacientes nuevos.
           </p>
           <a
-            href="https://wa.me/5491112345678?text=Hola!%20Quiero%20renovar%20para%20el%20pr%C3%B3ximo%20mes%20con%20ClinicLeads%20🚀"
+            href="https://wa.me/5492604266139?text=Hola!%20Quiero%20renovar%20para%20el%20pr%C3%B3ximo%20mes%20con%20ClinicLeads%20🚀"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-whatsapp"

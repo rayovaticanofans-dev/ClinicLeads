@@ -1,6 +1,6 @@
 const WA_URL =
-  'https://wa.me/5491112345678?text=' +
-  encodeURIComponent('Hola! Quiero saber más sobre ClinicLeads y cómo conseguir más pacientes para mi clínica 🏥')
+  'https://wa.me/5492604266139?text=' +
+  encodeURIComponent('Quiero empezar a recibir pacientes esta semana 🏥')
 
 export default function FloatingWhatsApp() {
   return (

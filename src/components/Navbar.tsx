@@ -46,7 +46,7 @@ export default function Navbar() {
             </Link>
           ))}
           <a
-            href="https://wa.me/5491112345678?text=Hola!%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20ClinicLeads"
+            href="https://wa.me/5492604266139?text=Quiero%20empezar%20a%20recibir%20pacientes%20esta%20semana%20🏥"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"
@@ -97,7 +97,7 @@ export default function Navbar() {
             </Link>
           ))}
           <a
-            href="https://wa.me/5491112345678?text=Hola!%20Quiero%20m%C3%A1s%20informaci%C3%B3n"
+            href="https://wa.me/5492604266139?text=Quiero%20empezar%20a%20recibir%20pacientes%20esta%20semana%20🏥"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"
