@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 
-const WA_URL = 'https://wa.me/5491112345678?text=' + encodeURIComponent('Quiero empezar a recibir pacientes esta semana 🏥')
+const WA_URL = 'https://wa.me/5492604266139?text=' + encodeURIComponent('Quiero empezar a recibir pacientes esta semana 🏥')
 
 // ── Accordion item ──────────────────────────────────────────────────────────
 function FAQItem({ q, a }: { q: string; a: string }) {
@@ -397,7 +397,7 @@ export default function Landing() {
             <div>
               <h4 style={{ color: 'white', marginBottom: '1rem', fontFamily: 'var(--font-heading)' }}>Contacto</h4>
               <a href={WA_URL} target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.9rem', color: '#25D366', fontWeight: 600 }}>
-                💬 WhatsApp: +54 911 1234-5678
+                💬 WhatsApp: +54 9 260 426-6139
               </a>
             </div>
           </div>
